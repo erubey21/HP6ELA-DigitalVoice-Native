@@ -1,5 +1,5 @@
-name: RX/TX test report / Informe de prueba RX/TX
-description: Share a real on-air test result (success or failure). / Comparta el resultado de una prueba real (éxito o fallo).
+name: "RX/TX test report / Informe de prueba RX/TX"
+description: "Share a real on-air test result (success or failure). / Comparta el resultado de una prueba real (éxito o fallo)."
 labels: ["test-report"]
 body:
   - type: markdown
@@ -7,45 +7,84 @@ body:
       value: |
         Transmit only where your licence and the reflector rules allow it; prefer Parrot/echo services and identify with your callsign.
         Transmita solo donde lo permitan su licencia y las reglas del reflector; prefiera Parrot o eco e identifíquese.
+        **Never share passwords, tokens, private keys, private IDs, or unreviewed logs. / Nunca comparta contraseñas, tokens, claves privadas, identificadores privados ni registros sin revisar.**
   - type: input
     id: version
-    attributes: {label: "App version and build / Versión y compilación"}
-    validations: {required: true}
+    attributes:
+      label: "App version and build / Versión y compilación"
+    validations:
+      required: true
   - type: input
     id: mac
-    attributes: {label: Mac model, chip and macOS version / Mac, chip y macOS, placeholder: "Mac mini M1, macOS 14.7"}
-    validations: {required: true}
+    attributes:
+      label: "Mac model, chip and macOS version / Mac, chip y macOS"
+      placeholder: "Mac mini M1, macOS 14.7"
+    validations:
+      required: true
   - type: input
     id: country
-    attributes: {label: "Country / País"}
+    attributes:
+      label: "Country (optional) / País (opcional)"
   - type: dropdown
     id: mode
     attributes:
-      label: Mode / Modo
-      options: [M17, DMR, YSF DN, YSF VW, FCS, D-STAR DExtra/XRF, D-STAR DPlus/REF, D-STAR DCS, D-STAR XLX, NXDN, P25, AllStarLink]
-    validations: {required: true}
+      label: "Mode / Modo"
+      options: ["M17", "DMR", "YSF DN", "YSF VW", "FCS", "D-STAR DExtra/XRF", "D-STAR DPlus/REF", "D-STAR DCS", "D-STAR XLX", "NXDN", "P25", "AllStarLink"]
+    validations:
+      required: true
   - type: input
     id: destination
-    attributes: {label: Network, reflector/module or TG/slot / Red, reflector/módulo o TG/ranura}
-    validations: {required: true}
+    attributes:
+      label: "Network, reflector/module or TG/slot / Red, reflector/módulo o TG/ranura"
+      description: "Public destination only; no private servers or credentials. / Solo destinos públicos; no servidores privados ni credenciales."
+    validations:
+      required: true
   - type: dropdown
     id: link
-    attributes: {label: Link / Enlace, options: ["OK", "Failed / Falló", "Not tried / No probado"]}
-    validations: {required: true}
+    attributes:
+      label: "Link / Enlace"
+      options: ["OK", "Failed / Falló", "Not tried / No probado"]
+    validations:
+      required: true
   - type: dropdown
     id: rx
-    attributes: {label: RX, options: ["OK", "Partial / Parcial", "Failed / Falló", "Not tried / No probado"]}
-    validations: {required: true}
+    attributes:
+      label: "RX"
+      options: ["OK", "Partial / Parcial", "Failed / Falló", "Not tried / No probado"]
+    validations:
+      required: true
   - type: dropdown
     id: tx
-    attributes: {label: TX, options: ["OK (heard by another station or echo)", "Partial / Parcial", "Failed / Falló", "Not tried / No probado"]}
-    validations: {required: true}
+    attributes:
+      label: "TX"
+      options: ["OK (heard by another station or echo)", "Partial / Parcial", "Failed / Falló", "Not tried / No probado"]
+    validations:
+      required: true
   - type: textarea
     id: audio
-    attributes: {label: "Audio quality and reports received / Calidad de audio y reportes recibidos"}
+    attributes:
+      label: "Audio quality and reports received / Calidad de audio y reportes recibidos"
+      description: "Intelligibility, clipping, delay, dropouts, volume. / Inteligibilidad, saturación, retardo, cortes, volumen."
   - type: input
     id: duration
-    attributes: {label: Session length / Duración de la sesión, placeholder: "2 h, 1 reconnection"}
+    attributes:
+      label: "Session length / Duración de la sesión"
+      placeholder: "2 h, 1 reconnection"
+  - type: textarea
+    id: stability
+    attributes:
+      label: "Stability and resources / Estabilidad y recursos"
+      description: "Crashes, reconnection, CPU, memory, battery; include measurements only if available. / Cierres, reconexión, CPU, memoria, batería; incluya mediciones solo si dispone de ellas."
   - type: textarea
     id: diagnostics
-    attributes: {label: Diagnostics (optional, reviewed) / Diagnóstico (opcional, revisado), render: text}
+    attributes:
+      label: "Diagnostics (optional, reviewed) / Diagnóstico (opcional, revisado)"
+      description: "Review Copiar diagnóstico; redact callsigns and IDs if you prefer, and remove sensitive information before posting. / Revise Copiar diagnóstico; oculte indicativos e ID si lo prefiere y elimine información sensible."
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Privacy / Privacidad"
+      options:
+        - label: "I reviewed the report and removed credentials and sensitive data. / Revisé el informe y eliminé credenciales y datos sensibles."
+          required: true
