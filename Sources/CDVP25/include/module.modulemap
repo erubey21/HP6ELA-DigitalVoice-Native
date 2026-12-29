@@ -1,0 +1,6 @@
+// Explicit module map (see CDVProto): P25 phase 1 network records, voice bridge and reflector link. Phase F.
+module CDVP25 {
+    header "dvp25/p25.h"
+    header "dvp25/p25_voice.h"
+    export *
+}

@@ -1,0 +1,9 @@
+# NXDNHosts.seed.txt — semilla mínima de HP6ELA Digital Voice Native 0.5.0 (solo si no hay ninguna descarga válida).
+# Extracto literal de NXDN_Hosts.txt de Pi-Star (https://www.pistar.uk/downloads/NXDN_Hosts.txt, generado 2026-12-10 00:17 UTC).
+# Reflector data provided by DVRef - https://dvref.com/aup/ (CC-BY-4.0)
+# Format: designator<TAB>host<TAB>port
+12	reflector.nxdn.es	41400
+14	nxdn.c4fm.es	41401
+49	xlx049.dyndns.org	41400
+7144	nxdn-hp3.2ham.link	41400
+9140	nxdn.radioarca.net	41400

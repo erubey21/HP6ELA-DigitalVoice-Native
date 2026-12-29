@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>HP6ELA Digital Voice Native</string>
+  <key>CFBundleDisplayName</key><string>HP6ELA Digital Voice Native</string>
+  <key>CFBundleIdentifier</key><string>net.hp6ela.digitalvoice.native.public</string>
+  <key>CFBundleExecutable</key><string>HP6ELADigitalVoiceNative</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>__VERSION__</string>
+  <key>CFBundleVersion</key><string>__BUILD__</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
+  <key>CFBundleDevelopmentRegion</key><string>es</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>LSArchitecturePriority</key><array><string>arm64</string></array>
+  <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSSupportsAutomaticTermination</key><false/>
+  <key>NSSupportsSuddenTermination</key><false/>
+  <key>NSMicrophoneUsageDescription</key><string>HP6ELA Digital Voice Native usa el micrófono solo con la transmisión armada o durante la prueba local de micrófono.</string>
+  <!-- 0.8.1: único dominio con HTTP sin cifrar permitido (espejo HP3ICC; su puerto 443 presenta un certificado de otro
+       nombre). Solo ese nombre, sin subdominios ni carga arbitraria global. -->
+  <key>NSAppTransportSecurity</key>
+  <dict>
+    <key>NSExceptionDomains</key>
+    <dict>
+      <key>datafiles.2ham.link</key>
+      <dict>
+        <key>NSIncludesSubdomains</key><false/>
+        <key>NSExceptionAllowsInsecureHTTPLoads</key><true/>
+      </dict>
+    </dict>
+  </dict>
+  <key>NSHumanReadableCopyright</key><string>© 2026 Erubey L. Agudo Arenas (HP6ELA) · GPL-3.0-or-later</string>
+</dict>
+</plist>

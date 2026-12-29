@@ -1,0 +1,7 @@
+// Mapa de módulo explícito (véase CDVProto). Codec 2 y mbelib-neo no se exponen a Swift: solo los envoltorios
+// m17v_* (Codec 2, M17) y dvv_* (motor común MBE).
+module CDVCodec {
+    header "dvcodec/m17_voice.h"
+    header "dvcodec/dv_vocoder.h"
+    export *
+}

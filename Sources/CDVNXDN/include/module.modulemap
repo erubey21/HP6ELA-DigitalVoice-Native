@@ -1,0 +1,6 @@
+// Mapa de módulo explícito (véase CDVProto): NXDN (tramas de red, protocolo del reflector, voz y enlace). Fase E.
+module CDVNXDN {
+    header "dvnxdn/nxdn.h"
+    header "dvnxdn/nxdn_voice.h"
+    export *
+}

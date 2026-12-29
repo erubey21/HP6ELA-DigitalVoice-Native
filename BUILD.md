@@ -20,7 +20,7 @@ git clone https://github.com/erubey21/HP6ELA-DigitalVoice-Native.git && cd HP6EL
 
 - **`Scripts/prepare-deps.sh --with-mbelib`** fetches Codec 2 1.2.0 and mbelib-neo 2.6.15 (with pffft-neo) at their pinned commits and builds them as static arm64 libraries in `Vendor/build/arm64`. It checks the commit hash of each one and runs mbelib-neo's own tests. You only need it the first time.
 - **`Scripts/build_app.sh`** runs these stages in order:
-  1. verification of scripts and sources, including the privacy audit (`Scripts/privacy_audit.py`);
+  1. verification of scripts and sources, including the privacy audit (`Scripts/privacy_audit.py`); distribution builds additionally strip debug symbols and reject embedded personal development paths before signing;
   2. the C tests with AddressSanitizer and UndefinedBehaviorSanitizer, then XCTest;
   3. the Release arm64 build;
   4. the `.app` bundle and a headless start-up test (DMR engine, vocoders, ID index, memory);
@@ -67,7 +67,7 @@ git clone https://github.com/<propietario>/HP6ELA-DigitalVoice-Native.git && cd 
 
 - **`Scripts/prepare-deps.sh --with-mbelib`** descarga Codec 2 1.2.0 y mbelib-neo 2.6.15 (con pffft-neo) en sus commits fijados y los compila como bibliotecas estáticas arm64 en `Vendor/build/arm64`. Comprueba el hash de cada commit y ejecuta las pruebas propias de mbelib-neo. Solo hace falta la primera vez.
 - **`Scripts/build_app.sh`** ejecuta estas etapas por orden:
-  1. verificación de scripts y fuentes, incluida la auditoría de privacidad (`Scripts/privacy_audit.py`);
+  1. verificación de scripts y fuentes, incluida la auditoría de privacidad (`Scripts/privacy_audit.py`); las compilaciones de distribución eliminan además los símbolos de depuración y rechazan rutas personales incrustadas antes de firmar;
   2. las pruebas C con AddressSanitizer y UndefinedBehaviorSanitizer, y después XCTest;
   3. la compilación Release arm64;
   4. el paquete `.app` y una prueba de arranque sin interfaz (motor DMR, vocoders, índice de ID, memoria);

@@ -1,0 +1,6 @@
+// Mapa de módulo explícito: SwiftPM no admite cabecera paraguas junto a subdirectorios en include/.
+module CDVProto {
+    header "dvproto/m17.h"
+    header "dvproto/m17_session.h"
+    export *
+}

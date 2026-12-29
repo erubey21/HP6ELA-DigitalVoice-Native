@@ -1,0 +1,6 @@
+// Mapa de módulo explícito (véase CDVProto): YSF DN (tramas, red del reflector, voz y enlace). Fase E.
+module CDVYSF {
+    header "dvysf/ysf.h"
+    header "dvysf/ysf_voice.h"
+    export *
+}

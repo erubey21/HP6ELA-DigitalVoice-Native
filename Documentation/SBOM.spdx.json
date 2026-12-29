@@ -1,0 +1,221 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "HP6ELA-DigitalVoice-Native-0.9.0",
+  "documentNamespace": "https://hp6ela.invalid/spdx/native-0.1.0-3dc34df9-ac39-5112-b131-5755acd3504f",
+  "creationInfo": {
+    "created": "2026-12-28T00:00:00Z",
+    "creators": [
+      "Tool: escrito a mano (fase A)",
+      "Organization: HP6ELA"
+    ],
+    "comment": "mbelib-neo y pffft-neo se enlazan a partir de la fase C. Las licencias declaradas de mbelib-neo siguen su legal/status.md (tablas TETRA NOASSERTION)."
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-hp6ela-native",
+      "name": "HP6ELA-DigitalVoice-Native",
+      "versionInfo": "0.9.0",
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "GPL-3.0-or-later",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-codec2",
+      "name": "codec2",
+      "versionInfo": "1.2.0",
+      "downloadLocation": "https://github.com/drowe67/codec2@06d4c11e699b0351765f10398abb4f663a984f36",
+      "licenseDeclared": "LGPL-2.1-only",
+      "licenseConcluded": "LGPL-2.1-only",
+      "copyrightText": "NOASSERTION",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-mbelib-neo",
+      "name": "mbelib-neo",
+      "versionInfo": "2.6.15",
+      "downloadLocation": "https://github.com/arancormonk/mbelib-neo@ee5c8c3434079a4d8c892751b6ac18758df09eb5",
+      "licenseDeclared": "GPL-2.0-or-later AND ISC AND LicenseRef-PFFFT AND NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-pffft-neo",
+      "name": "pffft-neo",
+      "versionInfo": "fd97fd6",
+      "downloadLocation": "https://github.com/arancormonk/pffft-neo@fd97fd6368c3fbf392b27671140aee0c95d9f587",
+      "licenseDeclared": "GPL-2.0-or-later AND LicenseRef-PFFFT",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-ref-ysfclients",
+      "name": "YSFClients (referencia de laboratorio, no distribuida)",
+      "versionInfo": "b709e418f21000ebbad0b9599ff0158a7b216137",
+      "downloadLocation": "https://github.com/g4klx/YSFClients",
+      "licenseDeclared": "GPL-2.0-or-later",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-ref-nxdnclients",
+      "name": "NXDNClients (referencia de laboratorio, no distribuida)",
+      "versionInfo": "4286c0a89d2665b4256eab3507ae38d30fa642fc",
+      "downloadLocation": "https://github.com/g4klx/NXDNClients",
+      "licenseDeclared": "GPL-2.0-or-later",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-ref-mmdvmcm",
+      "name": "MMDVM_CM (referencia de laboratorio, no distribuida)",
+      "versionInfo": "7328c9e9532d29cf4d9d7d24541d57f825207be4",
+      "downloadLocation": "https://github.com/juribeparada/MMDVM_CM",
+      "licenseDeclared": "GPL-2.0-or-later",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-ref-p25clients",
+      "name": "P25Clients (referencia de laboratorio, no distribuida)",
+      "versionInfo": "9893f49d3597863e6143216bb573e9f773e051f7",
+      "downloadLocation": "https://github.com/g4klx/P25Clients",
+      "licenseDeclared": "GPL-2.0-or-later",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-ref-droidstar",
+      "name": "DroidStar (referencia de laboratorio, no distribuida)",
+      "versionInfo": "647c148d786a767a66a80aaf60cd529f197edf2f",
+      "downloadLocation": "https://github.com/nostar/DroidStar",
+      "licenseDeclared": "GPL-3.0-or-later",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-ref-pysfreflector3",
+      "name": "pYSFReflector3 HP3ICC (referencia de laboratorio del lado del servidor, no distribuida)",
+      "versionInfo": "dab2d6f5916cda08396901bc1af65576f58e6219",
+      "downloadLocation": "https://github.com/hp3icc/pYSFReflector3",
+      "licenseDeclared": "GPL-3.0-or-later",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-data-dvref-seeds",
+      "name": "Semillas YSF/NXDN (extracto de Pi-Star, datos DVRef)",
+      "versionInfo": "2026-12-10",
+      "downloadLocation": "https://www.pistar.uk/downloads/",
+      "licenseDeclared": "CC-BY-4.0",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "Reflector data provided by DVRef - https://dvref.com/",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-data-fcsrooms",
+      "name": "Semilla de salas FCS (FCSRooms.txt de YSFClients, datos de xreflector.net)",
+      "versionInfo": "YSFClients b709e418 (lista del 2025-03-12)",
+      "downloadLocation": "https://github.com/g4klx/YSFClients",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "xreflector.net - FCS_Hosts.txt",
+      "filesAnalyzed": false,
+      "comment": "Listado de salas (datos). Se distribuye con su cabecera original en Resources/FCSHosts.seed.txt."
+    },
+    {
+      "SPDXID": "SPDXRef-ref-asl-app-rpt",
+      "name": "AllStarLink app_rpt (referencia de laboratorio, no distribuida)",
+      "versionInfo": "5221e7e8",
+      "downloadLocation": "https://github.com/AllStarLink/app_rpt",
+      "licenseDeclared": "GPL-2.0-only",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "filesAnalyzed": false,
+      "comment": "Especificación del modo X y de la configuración [allstar-public]/[iaxrpt]; fragmentos de configuración solo en Lab/iax/conf."
+    },
+    {
+      "SPDXID": "SPDXRef-ref-asl-standards",
+      "name": "AllStarLink Standards ASL002 (especificación, no distribuida)",
+      "versionInfo": "34be0335",
+      "downloadLocation": "https://github.com/AllStarLink/asl-standards",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-lab-asterisk",
+      "name": "Asterisk 20.6 (solo laboratorio, no distribuido ni enlazado)",
+      "versionInfo": "20.6.0",
+      "downloadLocation": "https://www.asterisk.org",
+      "licenseDeclared": "GPL-2.0-only",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-hp6ela-native"
+    },
+    {
+      "spdxElementId": "SPDXRef-hp6ela-native",
+      "relationshipType": "STATIC_LINK",
+      "relatedSpdxElement": "SPDXRef-codec2"
+    },
+    {
+      "spdxElementId": "SPDXRef-hp6ela-native",
+      "relationshipType": "STATIC_LINK",
+      "relatedSpdxElement": "SPDXRef-mbelib-neo"
+    },
+    {
+      "spdxElementId": "SPDXRef-mbelib-neo",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pffft-neo"
+    },
+    {
+      "spdxElementId": "SPDXRef-hp6ela-native",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-ref-ysfclients",
+      "comment": "oráculo de laboratorio, no enlazado"
+    },
+    {
+      "spdxElementId": "SPDXRef-hp6ela-native",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-ref-nxdnclients",
+      "comment": "oráculo de laboratorio, no enlazado"
+    },
+    {
+      "spdxElementId": "SPDXRef-hp6ela-native",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-ref-mmdvmcm",
+      "comment": "oráculo de laboratorio, no enlazado"
+    },
+    {
+      "spdxElementId": "SPDXRef-hp6ela-native",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-data-dvref-seeds"
+    }
+  ],
+  "hasExtractedLicensingInfos": [
+    {
+      "licenseId": "LicenseRef-PFFFT",
+      "name": "PFFFT/FFTPACK notices",
+      "extractedText": "Véase LICENSES/LicenseRef-PFFFT.txt"
+    }
+  ]
+}

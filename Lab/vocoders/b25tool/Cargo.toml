@@ -1,0 +1,8 @@
+[package]
+name = "b25tool"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+blip25-vocoder = { path = "../../.deps/blip25-vocoder" }
+[profile.release]
+opt-level = 3

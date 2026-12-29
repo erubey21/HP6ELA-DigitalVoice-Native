@@ -1,0 +1,7 @@
+// Mapa de módulo explícito (véase CDVProto): capa DMR y sesión Homebrew.
+module CDVDMR {
+    header "dvdmr/dmr.h"
+    header "dvdmr/dmr_hb.h"
+    header "dvdmr/dmr_voice.h"
+    export *
+}

@@ -1,0 +1,74 @@
+# Configuración del servidor ADN 2.7.1 de LABORATORIO (127.0.0.1). run_adn_lab.sh sustituye @PW@, @OUT@ y @PORT@.
+GLOBAL:
+  PING_TIME: 10
+  MAX_MISSED: 3
+  USE_ACL: true
+  REG_ACL: PERMIT:ALL
+  SUB_ACL: DENY:1
+  TGID_TS1_ACL: PERMIT:ALL
+  TGID_TS2_ACL: PERMIT:ALL
+  GEN_STAT_BRIDGES: true
+  SERVER_ID: 9999
+  VALIDATE_SERVER_IDS: false
+  TALKER_ALIAS: false
+REPORTS:
+  REPORT: false
+LOGGER:
+  LOG_FILE: @OUT@/servidor.log
+  LOG_HANDLERS: file
+  LOG_LEVEL: DEBUG
+  LOG_NAME: adn-lab
+ALIASES:
+  TRY_DOWNLOAD: false
+  PATH: @OUT@/
+  PEER_FILE: peer_ids.json
+  SUBSCRIBER_FILE: subscriber_ids.json
+  TGID_FILE: talkgroup_ids.json
+  LOCAL_SUBSCRIBER_FILE: local_subscriber_ids.json
+  STALE_DAYS: 9999
+PROXY:
+  LISTEN_PORT: @PORT@
+  LISTEN_IP: "127.0.0.1"
+  TARGET_SYSTEM: LAB
+  TIMEOUT: 30
+  DEBUG: true
+  CLIENT_INFO: true
+  BLACK_LIST: []
+  IP_BLACK_LIST: {}
+OBP_PROXY:
+  ENABLED: false
+DATABASE:
+  DB_SERVER: 127.0.0.1
+  DB_USERNAME: adnlab
+  DB_PASSWORD: adnlab
+  DB_NAME: adnlab
+  DB_PORT: 3306
+SELF_SERVICE:
+  USE_SELFSERVICE: true
+  PBKDF2_SALT: "LAB"
+  PBKDF2_ITERATIONS: 2000
+SYSTEMS:
+  LAB:
+    MODE: MASTER
+    ENABLED: true
+    REPEAT: true
+    MAX_PEERS: 10
+    EXPORT_AMBE: false
+    PASSPHRASE: "@PW@"
+    GROUP_HANGTIME: 1
+    USE_ACL: true
+    REG_ACL: PERMIT:ALL
+    SUB_ACL: DENY:1
+    TGID_TS1_ACL: PERMIT:ALL
+    TGID_TS2_ACL: PERMIT:ALL
+    DEFAULT_UA_TIMER: 10
+    SINGLE_MODE: false
+    VOICE_IDENT: false
+    TS1_STATIC: ""
+    TS2_STATIC: ""
+    DEFAULT_REFLECTOR: 0
+    ANNOUNCEMENT_LANGUAGE: es_ES
+    ALLOW_UNREG_ID: true
+    PROXY_CONTROL: false
+    OVERRIDE_IDENT_TG: ""
+    TG4000_VOICE: false

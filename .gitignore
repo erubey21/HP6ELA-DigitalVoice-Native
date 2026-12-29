@@ -1,0 +1,24 @@
+.build/
+.swiftpm/
+Vendor/
+Lab/.deps/
+Lab/.venv/
+Lab/results/vocoders-*/wav/
+Lab/results/vocoders-*/bin/
+Lab/results/vocoders-*/cargo/
+Lab/vocoders/b25tool/target/
+Lab/voices/*.wav
+Lab/results/pysf-*/
+
+# Public-release hygiene
+.DS_Store
+dist/
+Lab/results/
+__pycache__/
+*.p12
+*.key
+*.keychain
+*.keychain-db
+*.mobileprovision
+.env
+.env.*

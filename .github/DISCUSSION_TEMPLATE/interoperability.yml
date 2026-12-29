@@ -1,0 +1,11 @@
+title: "[Interop] "
+labels: ["interoperability"]
+body:
+  - type: input
+    id: network
+    attributes: {label: "Network and destination / Red y destino"}
+    validations: {required: true}
+  - type: textarea
+    id: notes
+    attributes: {label: "Setup notes (no passwords) / Notas de configuración (sin contraseñas)"}
+    validations: {required: true}
