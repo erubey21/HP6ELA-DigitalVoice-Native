@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and interoperability notes / Preguntas y notas de interoperabilidad
+    url: https://github.com/erubey21/HP6ELA-DigitalVoice-Native/discussions
+    about: Use Discussions for questions, setups and network notes.
+  - name: Security report / Informe de seguridad
+    url: mailto:erubey21@hotmail.com?subject=SECURITY%3A%20HP6ELA%20Digital%20Voice%20Native
+    about: Do not open public issues for vulnerabilities. Never include passwords or tokens.
